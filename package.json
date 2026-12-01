@@ -1,0 +1,26 @@
+{
+  "name": "mistura-fish",
+  "version": "1.0.0",
+  "description": "Panel web de Mistura Fish Cevichería: ventas (Loyverse), inventario, compras y reportes",
+  "main": "server.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.2.17"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
